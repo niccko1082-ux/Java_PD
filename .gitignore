@@ -1,0 +1,5 @@
+# Credenciales locales (usar config.properties.example como plantilla)
+config.properties
+
+# Maven
+target/
