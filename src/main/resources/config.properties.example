@@ -1,0 +1,7 @@
+db.url=jdbc:postgresql://<HOST>:5432/postgres
+db.user=<DB_USER>
+db.password=<DB_PASSWORD>
+db.driver=org.postgresql.Driver
+horaCheckIn=15
+horaCheckOut=12
+iva.rate=0.19
